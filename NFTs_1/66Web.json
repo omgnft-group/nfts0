@@ -1,0 +1,25 @@
+{
+  "format": "CHIP-0007",
+  "sensitive_content": true,
+  "name": "HOTSPOT #66",
+  "description": "Were you a good boy today?",
+  "series_number": 66,
+  "collection": {
+    "id": "98dab48e-33b0-4854-92fc-bd469be499aa",
+    "name": "HOTSPOT",
+    "attributes": [
+      {
+        "type": "description",
+        "value": "The collection is designed to meet all your needs."
+      },
+      {
+        "type": "icon",
+        "value": "https://raw.githubusercontent.com/ChiaPals/tst/refs/heads/main/icon.png"
+      },
+      {
+        "type": "banner",
+        "value": "https://raw.githubusercontent.com/ChiaPals/tst/refs/heads/main/banner.png"
+      }
+    ]
+  }
+}
